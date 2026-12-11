@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="img/petcare-icon.svg" rel="icon" type="image/svg+xml"/>
+<title>PetCare | Mascotas</title>
+<link href="css/estilos.css" rel="stylesheet"/>
+<script defer="" src="js/comun.js"></script><script defer="" src="js/mascotas.js"></script></head>
+<body>
+<header class="header">
+<div class="contenedor encabezado">
+<a class="marca" href="index.html">
+<img alt="Logo PetCare" class="logo" src="img/logo.png"/>
+<div><h1>PetCare</h1><p>Sistema Web de Gestión de una Veterinaria</p></div>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-toggle" id="menu-toggle" type="button">☰ Menú</button><nav aria-label="Navegación principal" class="menu" id="menu-principal">
+<a href="index.html">Inicio</a><a aria-current="page" class="activo" href="mascotas.html">Mascotas</a><a href="registro.html">Registro</a><a href="citas.html">Citas</a><a href="nosotros.html">Nosotros</a>
+</nav>
+</div>
+</header>
+<main class="contenedor seccion">
+<div class="encabezado-pagina">
+<span class="etiqueta">MÓDULO MASCOTAS</span>
+<h2>Listado de mascotas</h2>
+<p>Consulta organizada de las mascotas registradas en el template.</p>
+</div>
+<div class="filtros-mascotas"><div><label for="buscar-mascota">Buscar por nombre</label><input id="buscar-mascota" placeholder="Ejemplo: Luna" type="text"/></div><div><label for="filtro-especie">Filtrar por especie</label><select id="filtro-especie"><option value="">Todas</option><option value="perro">Perros</option><option value="gato">Gatos</option><option value="otro">Otras especies</option></select></div></div><div class="tabla-contenedor">
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Mascota</th>
+<th>Especie</th>
+<th>Raza</th>
+<th>Edad</th>
+<th>Propietario</th>
+</tr>
+</thead>
+<tbody id="mascotas-cuerpo"></tbody>
+<tfoot>
+<tr><td colspan="6" id="total-mascotas">Total de mascotas mostradas: 6</td></tr>
+</tfoot>
+</table>
+</div>
+<div class="nota">
+<strong>Nota:</strong> los datos son de ejemplo y se utilizan únicamente para representar visualmente el funcionamiento del sistema.
+        </div>
+</main>
+<footer class="footer">
+<div class="contenedor footer-contenido">
+<div>
+<strong>PetCare</strong>
+<p>Atención veterinaria y organización de información.</p>
+</div>
+<div>
+<p>Contacto: (01) 555-2026</p>
+<p>Lima, Perú</p>
+</div>
+<p>© <span id="anio"></span> PetCare. Todos los derechos reservados.</p>
+</div>
+</footer>
+</body>
+</html>

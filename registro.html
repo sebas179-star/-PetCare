@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="img/petcare-icon.svg" rel="icon" type="image/svg+xml"/>
+<title>PetCare | Registro</title>
+<link href="css/estilos.css" rel="stylesheet"/>
+<script defer="" src="js/comun.js"></script><script defer="" src="js/registro.js"></script></head>
+<body>
+<header class="header">
+<div class="contenedor encabezado">
+<a class="marca" href="index.html"><img alt="Logo PetCare" class="logo" src="img/logo.png"/><div><h1>PetCare</h1><p>Sistema Web de Gestión de una Veterinaria</p></div></a>
+<button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-toggle" id="menu-toggle" type="button">☰ Menú</button><nav aria-label="Navegación principal" class="menu" id="menu-principal"><a href="index.html">Inicio</a><a href="mascotas.html">Mascotas</a><a aria-current="page" class="activo" href="registro.html">Registro</a><a href="citas.html">Citas</a><a href="nosotros.html">Nosotros</a></nav>
+</div>
+</header>
+<main class="contenedor seccion">
+<div class="encabezado-pagina">
+<span class="etiqueta">MÓDULO REGISTRO</span>
+<h2>Registro de mascota</h2>
+<p>Formulario visual para ingresar información básica de una mascota.</p>
+</div>
+<form class="formulario" id="registro-mascota" novalidate="">
+<div class="campo-grupo">
+<label for="nombre">Nombre de mascota</label>
+<input aria-describedby="error-nombre" id="nombre" maxlength="30" minlength="2" name="nombre" placeholder="Ejemplo: Luna" required="" type="text"/><small aria-live="polite" class="mensaje-error" id="error-nombre"></small>
+</div><div class="campo-grupo campo-completo"><label for="propietario">Nombre del propietario</label><input aria-describedby="error-propietario" id="propietario" maxlength="60" minlength="3" name="propietario" placeholder="Ejemplo: Andrea Torres" required="" type="text"/><small aria-live="polite" class="mensaje-error" id="error-propietario"></small></div>
+<div class="campo-grupo">
+<label for="especie">Especie</label>
+<select aria-describedby="error-especie" id="especie" name="especie" required="">
+<option value="">Seleccione una opción</option>
+<option value="perro">Perro</option>
+<option value="gato">Gato</option>
+<option value="otro">Otra especie</option>
+</select><small aria-live="polite" class="mensaje-error" id="error-especie"></small>
+</div>
+<div class="campo-grupo">
+<label for="raza">Raza</label>
+<input aria-describedby="error-raza" id="raza" maxlength="50" name="raza" placeholder="Ejemplo: Beagle" type="text"/><small aria-live="polite" class="mensaje-error" id="error-raza"></small>
+</div>
+<div class="campo-grupo">
+<label for="edad">Edad</label>
+<input aria-describedby="error-edad" id="edad" max="30" min="0" name="edad" placeholder="Ejemplo: 3" step="1" type="number"/><small aria-live="polite" class="mensaje-error" id="error-edad"></small>
+</div>
+<fieldset class="campo-grupo">
+<legend>Sexo</legend>
+<label class="opcion"><input name="sexo" type="radio" value="hembra"/> Hembra</label>
+<label class="opcion"><input name="sexo" type="radio" value="macho"/> Macho</label>
+</fieldset>
+<fieldset class="campo-grupo">
+<legend>Servicios de interés</legend>
+<label class="opcion"><input name="servicios" type="checkbox" value="consulta"/> Consulta veterinaria</label>
+<label class="opcion"><input name="servicios" type="checkbox" value="vacunacion"/> Vacunación</label>
+<label class="opcion"><input name="servicios" type="checkbox" value="desparasitacion"/> Desparasitación</label>
+</fieldset>
+<div class="campo-grupo campo-completo">
+<label for="observaciones">Observaciones</label>
+<textarea aria-describedby="error-observaciones" id="observaciones" maxlength="500" name="observaciones" placeholder="Escriba información adicional..." rows="5"></textarea><small aria-live="polite" class="mensaje-error" id="error-observaciones"></small>
+</div>
+<div class="campo-completo">
+<button class="boton" type="submit">Registrar mascota</button>
+<button class="boton boton-secundario" type="reset">Limpiar formulario</button>
+</div>
+</form><p class="estado-js" id="registro-estado" role="status"></p>
+</main>
+<footer class="footer">
+<div class="contenedor footer-contenido">
+<div>
+<strong>PetCare</strong>
+<p>Atención veterinaria y organización de información.</p>
+</div>
+<div>
+<p>Contacto: (01) 555-2026</p>
+<p>Lima, Perú</p>
+</div>
+<p>© <span id="anio"></span> PetCare. Todos los derechos reservados.</p>
+</div>
+</footer>
+</body>
+</html>

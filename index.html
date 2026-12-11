@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="img/petcare-icon.svg" rel="icon" type="image/svg+xml"/>
+<title>PetCare | Inicio</title>
+<link href="css/estilos.css" rel="stylesheet"/>
+<script defer="" src="js/comun.js"></script><script defer="" src="js/inicio.js"></script></head>
+<body>
+<header class="header">
+<div class="contenedor encabezado">
+<a class="marca" href="index.html">
+<img alt="Logo PetCare" class="logo" src="img/logo.png"/>
+<div>
+<h1>PetCare</h1>
+<p>Sistema Web de Gestión de una Veterinaria</p>
+</div>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú" class="menu-toggle" id="menu-toggle" type="button">☰ Menú</button><nav aria-label="Navegación principal" class="menu" id="menu-principal">
+<a aria-current="page" class="activo" href="index.html">Inicio</a>
+<a href="mascotas.html">Mascotas</a>
+<a href="registro.html">Registro</a>
+<a href="citas.html">Citas</a>
+<a href="nosotros.html">Nosotros</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="banner">
+<div class="contenedor banner-contenido">
+<div>
+<span class="etiqueta">ATENCIÓN VETERINARIA</span>
+<h2>Cuidamos a quienes hacen hogar</h2>
+<p>Un template web sencillo para organizar información de mascotas, registros y citas.</p>
+<a class="boton" href="registro.html">Registrar una mascota</a><button class="boton boton-secundario" id="abrir-info" type="button">Conocer PetCare</button>
+</div>
+<img alt="Gato descansando en casa" class="banner-imagen" decoding="async" src="img/inicio-gato.jpg"/>
+</div>
+</section>
+<section class="contenedor seccion">
+<div class="titulo-seccion">
+<span>PetCare</span>
+<h2>Accesos principales</h2>
+<p>Consulta información, registra mascotas y revisa las citas programadas.</p>
+</div>
+<div class="tarjetas">
+<article class="tarjeta">
+<img alt="Perro Beagle" class="tarjeta-imagen" decoding="async" loading="lazy" src="img/luna.jpg"/>
+<h3>Mascotas</h3>
+<p>Revisa el listado de mascotas registrado en el sistema.</p>
+<a class="enlace" href="mascotas.html">Ver listado</a>
+</article>
+<article class="tarjeta">
+<div aria-hidden="true" class="icono">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<rect height="17" rx="2" width="14" x="5" y="4"></rect>
+<path d="M9 4.5h6M8.5 10h7M8.5 14h7M8.5 18h4"></path>
+</svg>
+</div>
+<h3>Registro</h3>
+<p>Completa el formulario para registrar una nueva mascota.</p>
+<a class="enlace" href="registro.html">Abrir formulario</a>
+</article>
+<article class="tarjeta">
+<div aria-hidden="true" class="icono">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<rect height="15.5" rx="2" width="17" x="3.5" y="5"></rect>
+<path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h2M14 13h2M8 16.5h2"></path>
+</svg>
+</div>
+<h3>Citas</h3>
+<p>Consulta visualmente la agenda de atención veterinaria.</p>
+<a class="enlace" href="citas.html">Ver agenda</a>
+</article>
+</div>
+</section>
+<section class="contenedor seccion suave">
+<div class="dos-columnas">
+<div>
+<h2>Servicios principales</h2>
+<p>PetCare presenta una propuesta visual centrada en las necesidades básicas de una veterinaria.</p>
+<ul class="lista-simple" id="servicios-dinamicos"></ul>
+</div>
+<img alt="Veterinaria atendiendo a un perro" class="imagen-seccion" decoding="async" loading="lazy" src="img/consulta.jpg"/>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="contenedor footer-contenido">
+<div>
+<strong>PetCare</strong>
+<p>Atención veterinaria y organización de información.</p>
+</div>
+<div>
+<p>Contacto: (01) 555-2026</p>
+<p>Lima, Perú</p>
+</div>
+<p>© <span id="anio"></span> PetCare. Todos los derechos reservados.</p>
+</div>
+</footer>
+<dialog class="modal-petcare" id="modal-petcare"><div class="modal-interior"><button aria-label="Cerrar ventana" class="modal-cerrar" type="button">×</button><span class="etiqueta">PETCARE</span><h2>Bienvenido a PetCare</h2><p>Conoce nuestros servicios de atención veterinaria, registro de mascotas y consulta de citas.</p><button class="boton modal-aceptar" type="button">Entendido</button></div></dialog></body>
+</html>
